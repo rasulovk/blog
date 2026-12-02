@@ -208,7 +208,7 @@ Bu sənədlərin əksəriyyəti bənzər tələbləri ehtiva edir, yalnız istif
 
 ### ICS CERT Cybersecurity Evaluation Tool (CSET)
 
-![isc scada cert](https://cyberhub.az/wp-content/uploads/2025/09/isc-scada_cert.webp "ICS SCADA: Şəbəkəsinin Təhlükəsizliyi 1")
+![](/images/obsidian/ics-scada-s-%C9%99b%C9%99k%C9%99sinin-t%C9%99hlu-k%C9%99sizliyi/Pasted%20image%2020261202160212.png)
 
 Kiber Təhlükəsizlik Qiymətləndirmə Aləti ([Cyber Security Evaluation Tool \[CSET®\]](https://www.cisa.gov/resources-tools/services/cyber-security-evaluation-tool-cset)) ABŞ Daxili Təhlükəsizlik Departamenti (Department of Homeland Security \[DHS\]) məhsuludur və təşkilatlara əsas milli kiber aktivlərini qorumaqda kömək edir. Bu alət DHS Sənaye Nəzarət Sistemi Kiber Təcili Reaksiya Komandası (ICS-CERT) rəhbərliyi altında, kibertəhlükəsizlik üzrə mütəxəssislər tərəfindən və Milli Standartlar və Texnologiya İnstitutu (National Institute of Standards and Technology \[NIST\]) dəstəyi ilə hazırlanmışdır. Bu alət istifadəçilərə kiber sistemlər və şəbəkələrinin təhlükəsizlik mövqeyini qiymətləndirmək üçün sistemli və təkrarlana bilən yanaşma təqdim edir. Buraya bütün sənaye nəzarət və İT sistemləri ilə bağlı həm yüksək səviyyəli, həm də ətraflı suallar daxildir.
 
