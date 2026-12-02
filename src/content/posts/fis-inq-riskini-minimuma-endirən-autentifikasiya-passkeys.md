@@ -28,7 +28,7 @@ Gəlin araşdıraq ki, WebAuthn bu sadə kriptoqrafik fıçıları necə fişinq
 
 Ref: [Passkeys technical details](https://www.passkeys.io/technical-details)
 
-![Passkeys vs Passwords](https://cyberhub.az/wp-content/uploads/2025/11/passkeys_flow.webp "Fişinq riskini minimuma endirən autentifikasiya: Passkeys 1")
+![](/images/obsidian/fis-inq-riskini-minimuma-endir%C9%99n-autentifikasiya-passkeys/Pasted%20image%2020261202160040.png)
 
 Yuxarıdakı sxemdə passkeys istifadə olunaraq autentifikasiya prosesinin necə işlədiyini görə bilərsən:
 
