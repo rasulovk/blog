@@ -17,7 +17,7 @@ Müasir təşkilatlarda risk idarəetməsi sadəcə “təhlükələrin qarşıs
 👉 biznes proseslərinin davamlılığı,  
 👉 təşkilati aktivlərin qorunması.
 
-![risk-idarəetməsi-raci-modeli-ii-hissə](https://cyberhub.az/wp-content/uploads/2025/08/raci-2.png)
+![](/images/obsidian/effektiv-t%C9%99s-kilati-i-dar%C9%99etm%C9%99-v%C9%99-risk-i-dar%C9%99etm%C9%99si-raci-modeli-il%C9%99-strateji-yanas-ma-2-hiss%C9%99/Pasted%20image%2020261202155917.png)
 
 RACI Modelinin Əhəmiyyəti
 
