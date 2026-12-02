@@ -13,7 +13,7 @@ ISO 27001 tətbiq olunduqdan sonra növbəti kritik mərhələ — sistemin nə 
 
 Bu məqalədə audit prosesinin mərhələli şəkildə necə planlaşdırıldığı, həyata keçirildiyi və nəticələrinin sənədləşdirildiyi izah olunur, eyni zamanda auditorların nəzərə almalı olduğu əsas məqamlar və faydalı praktik yanaşmalar paylaşılır.
 
-![ISO 27001 auditi – Təhlükəsizliyin mərhələli qurulmasını əks etdirən rəqəmsal vizual.](https://cyberhub.az/wp-content/uploads/2025/07/5438099342234875580.jpg)
+![](/images/obsidian/iso-27001-auditinin-pes-%C9%99kar-i-cras%C4%B1-uyg-unlug-un-o-lc-u-lm%C9%99si-v%C9%99-davaml%C4%B1-t%C9%99kmill%C9%99s-dirm%C9%99nin-yoxlanmas%C4%B1/Pasted%20image%2020261202160250.png)
 
 ISO 27001 auditi – Təhlükəsizliyin mərhələli qurulmasını əks etdirən rəqəmsal vizual.
 
