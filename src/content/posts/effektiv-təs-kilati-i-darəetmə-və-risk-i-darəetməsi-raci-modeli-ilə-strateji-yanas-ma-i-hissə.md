@@ -52,13 +52,13 @@ Məsələn, bir şirkət yeni bazara çıxmaq qərarı verəndə, bu qərarın b
 
 ## 3\. Struktur və Rollar: RACI Modeli
 
-![Risk idarəetməsi](https://cyberhub.az/wp-content/uploads/2025/07/photo_5203912672712718100_y-1.jpg)
+![](/images/obsidian/effektiv-t%C9%99s-kilati-i-dar%C9%99etm%C9%99-v%C9%99-risk-i-dar%C9%99etm%C9%99si-raci-modeli-il%C9%99-strateji-yanas-ma-i-hiss%C9%99/Pasted%20image%2020261202155954.png)
 
 RACİ Modeli
 
 Risk idarəetməsi yalnız prosedurlar toplusu deyil; burada insanların rolu və qarşılıqlı məsuliyyətləri uğurun əsas şərtlərindəndir. Təşkilat daxilində kiminsə hansı funksiyanı icra etdiyini, kimə hesabat verdiyini və kimin məlumatlandırıldığını bilməmək, risklərin vaxtında və effektiv idarə olunmamasına gətirib çıxarır. Bu səbəbdən **RACI modeli** (*Responsible, Accountable, Consulted, Informed*) müəssisələr üçün vacib idarəetmə alətidir.
 
-**![RACİ Model](https://cyberhub.az/wp-content/uploads/2025/07/1111.png "📋Effektiv Təşkilati İdarəetmə və Risk İdarəetməsi: RACI Modeli ilə Strateji Yanaşma– I Hissə 2")**
+![](/images/obsidian/effektiv-t%C9%99s-kilati-i-dar%C9%99etm%C9%99-v%C9%99-risk-i-dar%C9%99etm%C9%99si-raci-modeli-il%C9%99-strateji-yanas-ma-i-hiss%C9%99/Pasted%20image%2020261202160008.png)****
 
 **Əsas açar iştirakçılar**
 
