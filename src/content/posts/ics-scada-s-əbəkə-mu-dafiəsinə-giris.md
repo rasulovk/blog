@@ -31,7 +31,7 @@ Oxşarlıqlar mövcud olsa da, ICS/SCADA sistemlərinin IT mühitindən əhəmiy
 
 ## Tipik Təhlükəsizlik Modeli
 
-![ICS-SCADA Şəbəkə Müdafiəsinə Giriş](https://cyberhub.az/wp-content/uploads/2025/09/ChatGPT-Image-Sep-10-2025-03_13_12-PM.png "ICS-SCADA: Şəbəkə Müdafiəsinə Giriş 1")
+![](/images/obsidian/ics-scada-s-%C9%99b%C9%99k%C9%99-mu-dafi%C9%99sin%C9%99-giris/Pasted%20image%2020261202160221.png)
 
 Bu modelə baxarkən başa düşmək vacibdir ki, yuxarıdakı nümunə bizim **normal məlumat axınımızdır**. Onu komponentlərə böləndə görürük ki, hücumçunun baxış bucağından yanaşdıqda üstünlük qazanmaq üçün istifadə edilə biləcək çoxsaylı sahələr mövcuddur.
 
@@ -96,7 +96,7 @@ Sistemə autentifikasiya (Authentication) yolu ilə daxil olduqdan sonra, istifa
 
 Gəlin Purdue modeli üzərində dayanaraq NIST standartında müəyyən edilmiş təhlükəsizlik səviyyələrinə nəzər salaq:
 
-![ISC-SCADA Purdue model](https://cyberhub.az/wp-content/uploads/2025/09/ChatGPT-Image-Sep-10-2025-03_34_54-PM-1.webp "ICS-SCADA: Şəbəkə Müdafiəsinə Giriş 2")
+![](/images/obsidian/ics-scada-s-%C9%99b%C9%99k%C9%99-mu-dafi%C9%99sin%C9%99-giris/Pasted%20image%2020261202160235.png)
 
 #### Ref: Guide to Operational Technology (OT) Security
 
