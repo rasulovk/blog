@@ -33,7 +33,7 @@ Kiberhücumların necə işlədiyini və honeypotların təhlükəsizlikdə nec�
 
 Link: [https://honeypot.cyberhub.az/](https://honeypot.cyberhub.az/public-dashboards/f6c2775144024f378ad073a544b6430b)
 
-![grafan_dashboard_honeypot_life](https://cyberhub.az/wp-content/uploads/2025/08/grafan_dashboard_honeypot_life.webp "Honeypot: İlk Müdafiə Xəttini Gücləndirmək 1")
+![](/images/obsidian/honeypot-i-lk-mu-dafi%C9%99-x%C9%99ttini-gu-cl%C9%99ndirm%C9%99k/Pasted%20image%2020261202160134.png)
 
 **Qeyd:** İctimaiyyət üçün təqdim etdiyim dashboard-da təhlükəsizlik səbəbi ilə zaman aralığı kiçik və sabit olaraq məhdudlaşdırılıb. Bu, məlumatların qorunması və potensial risklərin azaldılması məqsədi daşıyır.
 
@@ -412,7 +412,7 @@ python main.py
 
 Grafana konteyneri uğurla işə düşdükdən sonra ona daxil olaraq mövcud dashboard-ları nəzərdən keçirə bilərsiniz. Sonrakı addımda isə dashboard-u Grafana-ya yükləməkdir. Aşağıda hazır dashboard nümunəsini təqdim etmişəm. Yükləmə prosesindən sonra, hər bir vizuallaşdırmanın mənbəyinin **InfluxDB** olduğunu təsdiqləyin.
 
-![grafan_dashboard_honeypotwebp](https://cyberhub.az/wp-content/uploads/2025/08/grafan_dashboard_honeypotwebp-1.webp "Honeypot: İlk Müdafiə Xəttini Gücləndirmək 2")
+![](/images/obsidian/honeypot-i-lk-mu-dafi%C9%99-x%C9%99ttini-gu-cl%C9%99ndirm%C9%99k/Pasted%20image%2020261202160150.png)
 
 ```
 {
