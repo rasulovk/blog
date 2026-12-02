@@ -11,7 +11,7 @@ category: Infosec
 
 İnformasiya təhlükəsizliyi artıq yalnız IT şöbələrinin problemi deyil – bu, bütün təşkilatın dayanıqlığını və reputasiyasını qorumaq üçün vacib biznes prioritetidir. ISO 27001 standartı isə bu təhlükəsizlik ehtiyaclarını sistematik şəkildə idarə etməyə imkan verən beynəlxalq çərçivədir.
 
-![ISO 27001 ISMS İTİS ](https://cyberhub.az/wp-content/uploads/2025/05/5314615175594242658.jpg)
+![](/images/obsidian/iso-27001-t%C9%99tbiqin%C9%99-strateji-haz%C4%B1rl%C4%B1q-m%C9%99lumat-t%C9%99hlu-k%C9%99sizliyind%C9%99-sistemli-yanas-ma/Pasted%20image%2020261202160257.png)
 
 ISO 27001 tətbiqi
 
