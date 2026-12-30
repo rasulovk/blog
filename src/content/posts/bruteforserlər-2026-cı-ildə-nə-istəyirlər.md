@@ -1,6 +1,6 @@
 ---
 title: Bruteforserlər 2026-cı ildə nə istəyirlər
-date: 2026-12-26
+date: 2026-12-26T10:00:00
 author:
   name: Kamil R
   role: Writer
