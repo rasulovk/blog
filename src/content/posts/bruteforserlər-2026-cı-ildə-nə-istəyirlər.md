@@ -1,10 +1,11 @@
 ---
-title: Bruteforserlər 2026-cı ildə nə istəyirlər
+title: Bruteforserlər 2026-cı ildə nə istəyirlər?
 date: 2026-12-26T00:00:00
+pubDate: 2026-12-26
 author:
   name: Kamil R
   role: Writer
-description: Bruteforşerlər 2026-cı ildə nə istəyirlər? | SSH və HTTP tələ tədqiqatı
+description: Bruteforserlər 2026-cı ildə nə istəyirlər? | SSH, Telnet, RDP və HTTP(S) təl tədqiqatı, CVE-2026-24061 və canlı statistika
 tags:
   - bruteforce
   - ssh
