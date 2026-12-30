@@ -14,7 +14,7 @@ tags:
   - təhlükəsizlik
   - CVE-2026-24061
 excerpt:
-category: Engineering
+category: Security
 featured: false
 draft: false
 ---
